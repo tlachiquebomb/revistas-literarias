@@ -73,7 +73,11 @@
 * [Sitios de interes PDP](https://puntoenlinea.unam.mx/index.php/sitios-de-interes)
 * [Letras Libres Interactivas](https://web.archive.org/web/20020605021305/http://www.letraslibres.com/enlinea2.asp?sec=li&sec_id=4)
 
-### Literatura en español desde otros países
+### Buscador secundario de revistas
+
+* [Revistas independientes](https://cse.google.com/cse?cx=1441f1db66f9d493d)
+
+#### Literatura en español desde otros países
 
 * [Temporales](https://wp.nyu.edu/gsas-revistatemporales/) [Digital]
 * [Iowa Literaria](https://pubs.lib.uiowa.edu/iowaliteraria/issues/) [Digital]
